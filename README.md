@@ -1,36 +1,176 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CommerceFlow
 
-## Getting Started
+A modern ecommerce storefront built with **Next.js**, **TypeScript**, and **Tailwind CSS**, designed to deliver a premium shopping experience with a polished frontend and an admin-style dashboard.
 
-First, run the development server:
+## Overview
+
+CommerceFlow is a portfolio-grade ecommerce project focused on clean UI, responsive design, and realistic storefront flows. It includes product browsing, search, wishlist, cart, checkout, success flow, and an admin dashboard for product insights.
+
+## Highlights
+
+- Premium ecommerce homepage
+- Product listing page with filters
+- Single product detail page
+- Inline live search dropdown
+- Full search page
+- Wishlist / favorites
+- Cart functionality
+- Checkout flow
+- Success page
+- Admin dashboard with insights and charts
+- Mobile responsive navigation and layouts
+
+## Tech Stack
+
+- **Next.js 16**
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **Lucide React**
+- **Fake Store API**
+- **localStorage** for cart and wishlist persistence
+
+## Features
+
+### Storefront
+- Elegant homepage with category-driven sections
+- Product listing with search and category filtering
+- Product detail page with pricing and highlights
+- Wishlist management
+- Cart with quantity controls
+- Checkout form and order summary
+- Success / confirmation page
+
+### Search
+- Navbar live search dropdown
+- Dedicated search page
+- Search with default products and pagination-like browsing flow
+
+### Admin Dashboard
+- Product statistics
+- Category distribution
+- Stock distribution
+- Top rated products
+- Premium sidebar layout
+- Responsive dashboard sections
+
+### Responsive Experience
+- Mobile-friendly homepage
+- Responsive products page
+- Responsive product detail page
+- Responsive cart and checkout
+- Mobile wishlist and success pages
+- Mobile admin layout
+- Mobile drawer navigation
+
+## Project Structure
 
 ```bash
+src/
+  app/
+    admin/
+    cart/
+    checkout/
+    products/
+      [id]/
+    search/
+    success/
+    wishlist/
+  components/
+    layout/
+    storefront/
+  lib/
+  types/
+
+Getting Started
+
+Clone the repository
+git clone https://github.com/Basit95/commerce-flow.git
+cd commerce-flow
+
+Install dependencies
+npm install
+
+Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Build for production
+npm run build
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Start production server
+npm run start
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Configuration
+Remote Images
 
-## Learn More
+Make sure next.config.ts allows these image domains:
 
-To learn more about Next.js, take a look at the following resources:
+fakestoreapi.com
+images.unsplash.com
+cdn.dummyjson.com
+Demo Data
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project uses Fake Store API for product data.
+Some fields such as discount, brand, and multi-image gallery are adapted for storefront presentation.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Current Functionality
+Cart
+Add to cart
+Increase / decrease quantity
+Remove items
+Clear cart
+Persist cart in localStorage
+Wishlist
+Add to wishlist
+Remove from wishlist
+Clear wishlist
+Navbar wishlist count
+Search
+Search from navbar
+Live dropdown results
+Search page results
+Browse products by category
+Checkout
+Shipping details form
+Order summary
+Mock checkout submission
+Success page after order placement
+Admin
+Total products
+Categories count
+Low stock items
+Average price
+Stock and category insights
+Top categories and quick actions
+Deployment Notes
 
-## Deploy on Vercel
+Before deployment, verify:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+npm run build passes successfully
+all internal links work
+all image domains are configured
+cart and wishlist work in browser
+mobile menu works correctly
+checkout flow completes without issues
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Recommended deployment flow:
+
+Deploy to UAT / staging
+Complete QA testing
+Fix issues if found
+Push to production
+Future Improvements
+Real authentication
+Backend and database integration
+Real payment gateway
+Order history
+User profile area
+Coupon system
+Product reviews
+Admin CRUD for products
+Advanced filtering and sorting
+Author
+
+Basit Ahmed
+
+GitHub: Basit95
