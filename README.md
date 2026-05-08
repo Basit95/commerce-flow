@@ -82,25 +82,25 @@ src/
   lib/
   types/
 
-Getting Started
+## Getting Started
 
-Clone the repository
+## Clone the repository
 git clone https://github.com/Basit95/commerce-flow.git
 cd commerce-flow
 
-Install dependencies
+## Install dependencies
 npm install
 
-Run development server
+## Run development server
 npm run dev
 
-Build for production
+## Build for production
 npm run build
 
-Start production server
+## Start production server
 npm run start
 
-Configuration
+## Configuration
 Remote Images
 
 Make sure next.config.ts allows these image domains:
@@ -144,7 +144,7 @@ Stock and category insights
 Top categories and quick actions
 Deployment Notes
 
-Before deployment, verify:
+## Before deployment, verify:
 
 npm run build passes successfully
 all internal links work
@@ -153,7 +153,7 @@ cart and wishlist work in browser
 mobile menu works correctly
 checkout flow completes without issues
 
-Recommended deployment flow:
+## Recommended deployment flow:
 
 Deploy to UAT / staging
 Complete QA testing
@@ -171,6 +171,6 @@ Admin CRUD for products
 Advanced filtering and sorting
 Author
 
-Basit Ahmed
+## Basit Ahmed
 
 GitHub: Basit95
